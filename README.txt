@@ -1,0 +1,1 @@
+Local review only. Unused revisions, potential alternate maps and cover concepts. Do not upload to the public repository. Compare against the numbered contact sheet and manifest before replacing any candidate.
